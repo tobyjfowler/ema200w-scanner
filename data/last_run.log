@@ -33,7 +33,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1341 stocks, 7370 historic signals, 3 new live signals
+wrote 1341 stocks, 7351 historic signals, 54 new live signals
   fetched 1/1
-[fund] LS100: 474.59 · 200D 476.91 (-0.5%) · 100W 440.53 (+7.7%) · 200W 395.68 (+19.9%)
-wrote 1 funds, 0 new alerts
+[fund] LS100: 480.97 · 200D 476.95 (+0.8%) · 100W 440.65 (+9.1%) · 200W 395.75 (+21.5%)
+wrote 1 funds, 1 new alerts
