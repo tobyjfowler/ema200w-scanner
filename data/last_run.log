@@ -1,14 +1,11 @@
 [sp500] 503 symbols
-
-1 Failed download:
-['BA']: OperationalError('database is locked')
   fetched 100/503
   fetched 200/503
   fetched 300/503
   fetched 400/503
   fetched 500/503
   fetched 503/503
-[sp500] data for 502
+[sp500] data for 503
 [nasdaq100] 101 symbols
   fetched 100/101
   fetched 101/101
@@ -36,7 +33,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1337 stocks, 7354 historic signals, 0 new live signals
+wrote 1338 stocks, 7354 historic signals, 6 new live signals
   fetched 1/1
-[fund] LS100: 492.44 · 200D 477.33 (+3.2%) · 100W 441.68 (+11.5%) · 200W 396.71 (+24.1%)
+[fund] LS100: 494.78 · 200D 477.5 (+3.6%) · 100W 441.73 (+12.0%) · 200W 396.73 (+24.7%)
 wrote 1 funds, 0 new alerts
