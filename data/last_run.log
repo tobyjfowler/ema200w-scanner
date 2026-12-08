@@ -1,3 +1,4 @@
+looking up exchange for 1 new symbols
 [sp500] 503 symbols
   fetched 100/503
   fetched 200/503
@@ -10,6 +11,7 @@
   fetched 100/101
   fetched 101/101
 [nasdaq100] data for 101
+looking up exchange for 2 new symbols
 [sp400] 400 symbols
   fetched 100/400
   fetched 200/400
@@ -33,7 +35,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1338 stocks, 7354 historic signals, 6 new live signals
+wrote 1342 stocks, 7381 historic signals, 49 new live signals
   fetched 1/1
-[fund] LS100: 494.78 · 200D 477.5 (+3.6%) · 100W 441.73 (+12.0%) · 200W 396.73 (+24.7%)
-wrote 1 funds, 0 new alerts
+[fund] LS100: 489.29 · 200D 477.62 (+2.4%) · 100W 441.62 (+10.8%) · 200W 396.68 (+23.3%)
+wrote 1 funds, 1 new alerts
