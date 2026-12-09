@@ -1,17 +1,18 @@
-looking up exchange for 1 new symbols
 [sp500] 503 symbols
+
+2 Failed downloads:
+['APO', 'BALL']: OperationalError('database is locked')
   fetched 100/503
   fetched 200/503
   fetched 300/503
   fetched 400/503
   fetched 500/503
   fetched 503/503
-[sp500] data for 503
+[sp500] data for 501
 [nasdaq100] 101 symbols
   fetched 100/101
   fetched 101/101
 [nasdaq100] data for 101
-looking up exchange for 2 new symbols
 [sp400] 400 symbols
   fetched 100/400
   fetched 200/400
@@ -35,7 +36,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1342 stocks, 7381 historic signals, 49 new live signals
+wrote 1340 stocks, 7371 historic signals, 20 new live signals
   fetched 1/1
-[fund] LS100: 489.29 · 200D 477.62 (+2.4%) · 100W 441.62 (+10.8%) · 200W 396.68 (+23.3%)
-wrote 1 funds, 1 new alerts
+[fund] LS100: 485.89 · 200D 477.7 (+1.7%) · 100W 442.49 (+9.8%) · 200W 397.57 (+22.2%)
+wrote 1 funds, 0 new alerts
