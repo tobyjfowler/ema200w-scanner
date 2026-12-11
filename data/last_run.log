@@ -1,7 +1,7 @@
 [sp500] 503 symbols
 
 1 Failed download:
-['ABNB']: OperationalError('database is locked')
+['ACN']: OperationalError('database is locked')
   fetched 100/503
   fetched 200/503
   fetched 300/503
@@ -36,7 +36,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1341 stocks, 7382 historic signals, 13 new live signals
+wrote 1341 stocks, 7373 historic signals, 18 new live signals
   fetched 1/1
-[fund] LS100: 486.5 · 200D 477.79 (+1.8%) · 100W 442.51 (+9.9%) · 200W 397.57 (+22.4%)
+[fund] LS100: 485.45 · 200D 477.86 (+1.6%) · 100W 442.49 (+9.7%) · 200W 397.56 (+22.1%)
 wrote 1 funds, 0 new alerts
