@@ -1,11 +1,14 @@
 [sp500] 503 symbols
+
+1 Failed download:
+['BAC']: OperationalError('database is locked')
   fetched 100/503
   fetched 200/503
   fetched 300/503
   fetched 400/503
   fetched 500/503
   fetched 503/503
-[sp500] data for 503
+[sp500] data for 502
 [nasdaq100] 101 symbols
   fetched 100/101
   fetched 101/101
@@ -17,7 +20,6 @@
   fetched 400/400
 [sp400] data for 400
 [ftse100] 100 symbols
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BTA.L"}}}
 $BTA.L: No data found, symbol may be delisted
 
 1 Failed download:
@@ -33,7 +35,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1342 stocks, 7389 historic signals, 14 new live signals
+wrote 1341 stocks, 7390 historic signals, 25 new live signals
   fetched 1/1
-[fund] LS100: 470.63 · 200D 477.78 (-1.5%) · 100W 442.88 (+6.3%) · 200W 398.2 (+18.2%)
+[fund] LS100: 474.23 · 200D 477.74 (-0.7%) · 100W 442.95 (+7.1%) · 200W 398.24 (+19.1%)
 wrote 1 funds, 0 new alerts
