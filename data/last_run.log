@@ -6,6 +6,9 @@
   fetched 500/503
   fetched 503/503
 [sp500] data for 503
+looking up exchange for 2 new symbols
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 [nasdaq100] 101 symbols
   fetched 100/101
   fetched 101/101
@@ -32,7 +35,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1340 stocks, 7416 historic signals, 15 new live signals
+wrote 1339 stocks, 7409 historic signals, 59 new live signals
   fetched 1/1
 [fund] LS100: 485.36 · 200D 477.82 (+1.6%) · 100W 443.17 (+9.5%) · 200W 398.35 (+21.8%)
 wrote 1 funds, 0 new alerts
