@@ -2,6 +2,7 @@
   fetched 100/503
   fetched 200/503
   fetched 300/503
+Failed to get ticker 'MLM' reason: Failed to perform, curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
   fetched 400/503
   fetched 500/503
   fetched 503/503
@@ -10,12 +11,19 @@
   fetched 100/101
   fetched 101/101
 [nasdaq100] data for 101
+looking up exchange for 2 new symbols
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 [sp400] 400 symbols
   fetched 100/400
   fetched 200/400
+$PPC: possibly delisted; no price data found  (period=15y)
+
+1 Failed download:
+['PPC']: possibly delisted; no price data found  (period=15y)
   fetched 300/400
   fetched 400/400
-[sp400] data for 400
+[sp400] data for 399
 [ftse100] 100 symbols
 $BTA.L: No data found, symbol may be delisted
 
@@ -32,7 +40,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1339 stocks, 7406 historic signals, 7 new live signals
+wrote 1338 stocks, 7403 historic signals, 7 new live signals
   fetched 1/1
-[fund] LS100: 497.34 · 200D 478.32 (+4.0%) · 100W 444.24 (+12.0%) · 200W 399.34 (+24.5%)
+[fund] LS100: 498.21 · 200D 478.51 (+4.1%) · 100W 444.26 (+12.1%) · 200W 399.34 (+24.8%)
 wrote 1 funds, 0 new alerts
