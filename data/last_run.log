@@ -1,7 +1,7 @@
 [sp500] 503 symbols
 
 1 Failed download:
-['CEG']: OperationalError('database is locked')
+['CBRE']: OperationalError('database is locked')
   fetched 100/503
   fetched 200/503
   fetched 300/503
@@ -35,7 +35,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1339 stocks, 7409 historic signals, 12 new live signals
+wrote 1339 stocks, 7404 historic signals, 30 new live signals
   fetched 1/1
-[fund] LS100: 498.34 · 200D 478.71 (+4.1%) · 100W 445.33 (+11.9%) · 200W 400.33 (+24.5%)
+[fund] LS100: 496.83 · 200D 478.89 (+3.7%) · 100W 445.3 (+11.6%) · 200W 400.31 (+24.1%)
 wrote 1 funds, 0 new alerts
