@@ -1,14 +1,11 @@
 [sp500] 503 symbols
-
-1 Failed download:
-['CBRE']: OperationalError('database is locked')
   fetched 100/503
   fetched 200/503
   fetched 300/503
   fetched 400/503
   fetched 500/503
   fetched 503/503
-[sp500] data for 502
+[sp500] data for 503
 [nasdaq100] 101 symbols
   fetched 100/101
   fetched 101/101
@@ -35,7 +32,7 @@ $BTA.L: No data found, symbol may be delisted
 [markets] 25 symbols
   fetched 25/25
 [markets] data for 25
-wrote 1339 stocks, 7404 historic signals, 30 new live signals
+wrote 1340 stocks, 7413 historic signals, 3 new live signals
   fetched 1/1
-[fund] LS100: 496.83 · 200D 478.89 (+3.7%) · 100W 445.3 (+11.6%) · 200W 400.31 (+24.1%)
+[fund] LS100: 495.29 · 200D 479.06 (+3.4%) · 100W 445.27 (+11.2%) · 200W 400.3 (+23.7%)
 wrote 1 funds, 0 new alerts
